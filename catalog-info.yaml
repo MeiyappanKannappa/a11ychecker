@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: a11ychecker
+  annotations:
+    github.com/project-slug: MeiyappanKannappa/a11ychecker
+spec:
+  type: other
+  lifecycle: unknown
+  owner: sample
